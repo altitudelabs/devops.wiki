@@ -58,7 +58,7 @@ And press **Close**
 
 3) Make your `Dockerfile`. You can refer to [Docker official site](https://docs.docker.com/engine/reference/builder/).
 
-_Example of `Dockerfile`_
+_Example of_ `Dockerfile`
 
     # Latest Ubuntu LTS
     FROM ubuntu:14.04
@@ -79,8 +79,11 @@ _Example of `Dockerfile`_
     # Network config
     EXPOSE 3000
 
-    RUN mkdir /zappwears
-    WORKDIR /zappwears
+    RUN mkdir /src
+    WORKDIR /src
 
 ![](https://cloud.githubusercontent.com/assets/5036163/13980479/cf7c4658-f119-11e5-9abd-378de781bb1c.png)
 
+4) Build your docker image with `Dockerfile` you have created.
+
+`$ docker build -t image_name .`
