@@ -7,7 +7,7 @@
 
 **1) What is Docker**
 
-`Docker` is a lightweight sandbox which wraps up your application in a complete file system. It is similar to other VMs but having a different architecture which greatly speeds it up. It doesn't run whole OS in every VM so each VM consumes much less computing power. However all VMs still behave like different machines as they can have totally different environment settings.
+`Docker` is a lightweight sandbox which wraps up your application in a complete file system. It is similar to other VMs but having a different architecture which greatly speeds it up. It doesn't run whole OS in every VM so each sandbox consumes much less computing power. However all sandboxes still behave like different machines as they can have totally different environment settings.
 
 
 ![](https://cloud.githubusercontent.com/assets/5036163/14006135/1a2658e8-f1a5-11e5-8802-59fde97281c0.png) 
