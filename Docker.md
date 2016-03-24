@@ -159,11 +159,11 @@ You should see the server is up and running.
 
 1. How to build an image from Dockerfile?
 
-    `$ docker build -t [image_name] [path_of_dir_containing_Dockerfile]`
+    `$ docker build -t [image_name] [dir_of_folder_containing_dockerfile]`
 
 2. How to run Docker container with an image?
 
-    `$ docker run -v [local_dir_to_mount]:[docker_dir_mounting_to] -p [local_port_used]:[container_port_used] [image_name] [cmd_to_run_when_container_ready]`
+    `$ docker run -it -v [local_mount_dir]:[docker_mount_dir] -p [local_port]:[container_port] [image_name]`
 
 3. How to check existing containers?
 
@@ -171,7 +171,7 @@ You should see the server is up and running.
 
 4. How to check existing images?
 
-    `$ docker image`
+    `$ docker images`
 
 5. How to kill a running container?
 
@@ -192,7 +192,3 @@ You should see the server is up and running.
 9. How to use localhost:[port] instead of [docker_ip]:[port] in browser?
 
     `$ docker-machine ssh default -f -N -L [local_port]:localhost:[docker_port]`
-
-10. How to run container and directly ssh into it?
-
-    `$ docker run -it -v [local_dir_to_mount]:[docker_dir_mounting_to] -p [local_port_used]:[container_port_used] [image_name]`
