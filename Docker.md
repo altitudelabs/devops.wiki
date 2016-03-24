@@ -159,28 +159,40 @@ You should see the server is up and running.
 
 1. How to build an image from Dockerfile?
 
-`$ docker build -t [image_name] [path_of_dir_containing_Dockerfile]`
+    `$ docker build -t [image_name] [path_of_dir_containing_Dockerfile]`
 
 2. How to run Docker container with an image?
 
-`$ docker run [image_name] [cmd_to_run_when_container_ready]`
+    `$ docker run -v [local_dir_to_mount]:[docker_dir_mounting_to] -p [local_port_used]:[container_port_used] [image_name] [cmd_to_run_when_container_ready]`
 
 3. How to check existing containers?
 
-`$ docker ps`
+    `$ docker ps`
 
 4. How to check existing images?
 
-`$ docker image`
+    `$ docker image`
 
 5. How to kill a running container?
 
-`$ docker kill [container_id]`
+    `$ docker kill [container_id]`
 
 6. How to remove a container?
 
-`$ docker rm [container_id]`
+    `$ docker rm [container_id]`
 
 7. How to delete existing images?
 
-`$ docker rmi [image_id]`
+    `$ docker rmi [image_id]`
+
+8. How to check ip address being used by docker container?
+    
+    `$ docker-machine ls`
+
+9. How to use localhost:[port] instead of [docker_ip]:[port] in browser?
+
+    `$ docker-machine ssh default -f -N -L [local_port]:localhost:[docker_port]`
+
+10. How to run container and directly ssh into it?
+
+    `$ docker run -it -v [local_dir_to_mount]:[docker_dir_mounting_to] -p [local_port_used]:[container_port_used] [image_name]`
