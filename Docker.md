@@ -2,7 +2,7 @@
 * [Introduction](#intro)
 * [Install Docker on Mac OS](#install-on-mac)
 * [Run your project with Docker](#run-proj-with-docker)
-* [Common docker commands](#cmd)
+* [Common commands](#cmd)
 
 ## <a name="intro"></a>Introduction
 
@@ -155,7 +155,7 @@ You should see the server is up and running.
 
 ![](https://cloud.githubusercontent.com/assets/5036163/13981787/2bc968bc-f121-11e5-8f61-8aadcfaa6334.png) 
 
-## <a name="cmd"></a>Common docker commands
+## <a name="cmd"></a>Common commands
 
 1. How to build an image from Dockerfile?
 
