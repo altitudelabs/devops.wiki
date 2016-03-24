@@ -2,6 +2,7 @@
 * [Introduction](#intro)
 * [Install Docker on Mac OS](#install-on-mac)
 * [Run your project with Docker](#run-proj-with-docker)
+* [Common docker commands](#cmd)
 
 ## <a name="intro"></a>Introduction
 
@@ -154,3 +155,32 @@ You should see the server is up and running.
 
 ![](https://cloud.githubusercontent.com/assets/5036163/13981787/2bc968bc-f121-11e5-8f61-8aadcfaa6334.png) 
 
+## <a name="cmd"></a>Common docker commands
+
+1. How to build an image from Dockerfile?
+
+`$ docker build -t [image_name] [path_of_dir_containing_Dockerfile]`
+
+2. How to run Docker container with an image?
+
+`$ docker run [image_name] [cmd_to_run_when_container_ready]`
+
+3. How to check existing containers?
+
+`$ docker ps`
+
+4. How to check existing images?
+
+`$ docker image`
+
+5. How to kill a running container?
+
+`$ docker kill [container_id]`
+
+6. How to remove a container?
+
+`$ docker rm [container_id]`
+
+7. How to delete existing images?
+
+`$ docker rmi [image_id]`
