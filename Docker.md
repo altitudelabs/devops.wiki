@@ -1,4 +1,4 @@
-## Table of Content
+## <a name="table-of-content"></a>Table of Content
 * [Introduction](#intro)
 * [Install Docker on Mac OS](#install-on-mac)
 * [Run your project with Docker](#run-proj-with-docker)
@@ -6,7 +6,7 @@
 
 ## <a name="intro"></a>Introduction
 
-**1) What is Docker**
+**1) What is Docker** 
 
 `Docker` is a lightweight sandbox which wraps up your application in a complete file system. It is similar to other VMs but having a different architecture which greatly speeds it up. It doesn't run whole OS in every VM so each sandbox consumes much less computing power. However all sandboxes still behave like different machines as they can have totally different environment settings.
 
